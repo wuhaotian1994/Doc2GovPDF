@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#f5f6f1" />
+    <title>N3 级年终理论题库 · 护理练习册</title>
+    <link rel="icon" href="/mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/app.css" />
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <header class="mast">
+      <div class="mast-inner">
+        <div class="brand">
+          <img src="/mark.svg" alt="" width="34" height="38" /><span
+            >护理练习册</span
+          >
+        </div>
+        <button class="quiet" id="lock" hidden>退出练习</button>
+      </div>
+    </header>
+    <main>
+      <section id="gate" class="gate">
+        <div class="intro">
+          <h1>N3 级年终<br />理论题库<span class="stop">。</span></h1>
+          <p class="byline">
+            题目来源于成都市第八人民医院 N3 级年终理论考试题库。
+          </p>
+          <dl class="spec">
+            <div>
+              <dt>单选</dt>
+              <dd>81 <small>题</small></dd>
+            </div>
+            <div>
+              <dt>多选</dt>
+              <dd>9 <small>题</small></dd>
+            </div>
+            <div>
+              <dt>满分</dt>
+              <dd>100 <small>分</small></dd>
+            </div>
+          </dl>
+        </div>
+        <div class="entry">
+          <h2>进入练习</h2>
+          <p>输入访问密码，开始或继续上次练习。</p>
+          <form id="login" autocomplete="off">
+            <label for="secret">访问密码</label>
+            <div class="input-row">
+              <input
+                id="secret"
+                type="password"
+                required
+                maxlength="128"
+                autocomplete="off"
+                autocapitalize="none"
+                spellcheck="false"
+              /><button
+                type="button"
+                id="show-secret"
+                class="show"
+                aria-pressed="false"
+              >
+                显示
+              </button>
+            </div>
+            <p id="login-error" role="alert" class="error" hidden></p>
+            <button class="primary enter" type="submit">
+              进入题库 <span aria-hidden="true">→</span>
+            </button>
+          </form>
+        </div>
+      </section>
+      <div id="working" hidden></div>
+      <div id="problem" role="alert" hidden></div>
+      <noscript>请启用 JavaScript 后进入练习。</noscript>
+    </main>
+    <footer class="foot">
+      <span>N3 级护理理论练习</span><span>成都市第八人民医院题库</span>
+    </footer>
+  </body>
+</html>

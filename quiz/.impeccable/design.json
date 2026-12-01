@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-01T01:25:16Z",
+  "title": "护理练习册视觉说明",
+  "extensions": {
+    "breakpoints": [
+      { "name": "练习区单栏（最大宽度）", "value": "800px" },
+      { "name": "入口单栏（最大宽度）", "value": "580px" }
+    ],
+    "motion": [
+      { "name": "答题反馈", "value": "appear 0.15s ease-out", "purpose": "仅在允许动效时将不透明度从 0.65 提高至 1。" }
+    ]
+  },
+  "components": [
+    {
+      "name": "主按钮",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "html": "<button type=\"button\" class=\"ds-primary\">进入题库</button>",
+      "css": ".ds-primary { min-height: 45px; padding: 8px 21px; font: inherit; font-weight: 650; border: 1px solid var(--teal, #075c54); border-radius: 6px; background: var(--teal, #075c54); color: white; } .ds-primary:hover:not(:disabled) { background: #03473f; } .ds-primary:focus-visible { outline: 3px solid #ad7026; outline-offset: 3px; } .ds-primary:disabled { opacity: 0.52; }"
+    },
+    {
+      "name": "次按钮",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "html": "<button type=\"button\" class=\"ds-secondary\">上一题</button>",
+      "css": ".ds-secondary { min-height: 45px; padding: 8px 21px; font: inherit; font-weight: 650; color: var(--ink, #172d2b); border: 1px solid #8da49b; border-radius: 6px; background: transparent; } .ds-secondary:hover:not(:disabled) { background: var(--soft, #e1efe8); } .ds-secondary:focus-visible { outline: 3px solid #ad7026; outline-offset: 3px; } .ds-secondary:disabled { color: #738782; border-color: var(--line, #cbd6cd); }"
+    },
+    {
+      "name": "文字按钮",
+      "kind": "button",
+      "refersTo": "button-quiet",
+      "html": "<button type=\"button\" class=\"ds-quiet\">回看本卷</button>",
+      "css": ".ds-quiet { padding: 7px 11px; font: inherit; font-weight: 650; color: var(--teal, #075c54); border: 0; border-radius: 6px; background: none; } .ds-quiet:hover { background: var(--soft, #e1efe8); } .ds-quiet:focus-visible { outline: 3px solid #ad7026; outline-offset: 3px; }"
+    },
+    {
+      "name": "密码输入框",
+      "kind": "input",
+      "refersTo": "password-field",
+      "html": "<input type=\"password\" class=\"ds-field\" aria-label=\"访问密码\" autocomplete=\"off\">",
+      "css": ".ds-field { width: 100%; height: 49px; padding: 8px 64px 8px 13px; font: inherit; border: 1px solid #899d95; border-radius: 6px; background: white; caret-color: var(--teal, #075c54); } .ds-field:focus-visible { outline: 3px solid #ad7026; outline-offset: 3px; }"
+    },
+    {
+      "name": "题型标签",
+      "kind": "chip",
+      "refersTo": "question-type",
+      "html": "<span class=\"ds-type\">多选题</span>",
+      "css": ".ds-type { padding: 2px 9px; border-radius: 3px; background: var(--soft, #e1efe8); color: var(--teal, #075c54); font-size: 13px; font-weight: 650; }"
+    },
+    {
+      "name": "题面",
+      "kind": "card",
+      "refersTo": "paper-panel",
+      "html": "<article class=\"ds-paper\">本卷练习</article>",
+      "css": ".ds-paper { padding: clamp(22px, 3.1vw, 46px); border: 1px solid var(--line, #cbd6cd); border-radius: 12px; color: var(--ink, #172d2b); background: var(--card, #fffefa); } @media (max-width: 800px) { .ds-paper { padding: 24px; } } @media (max-width: 580px) { .ds-paper { padding: 17px 14px; } }"
+    }
+  ],
+  "narrative": {
+    "overview": "一屏围绕当前一项任务展开。题干、选项和解析使用可选取、可换行的文字，交卷后可从成绩页回到原题。"
+  }
+}
